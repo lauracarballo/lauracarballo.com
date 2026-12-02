@@ -89,13 +89,14 @@ export default function Home({ postList }) {
       <main>
         <section id="projects">
           <div className="row">
-            {/* TODO(laura): add public/portfolio-demo.* (screenshot of the demo portfolio) and pass it as image="/portfolio-demo.png" */}
             <Project
               featured
               title="Portfolio at Simply Wall St"
               subtitle="The feature investors use to track their holdings, returns and dividends on a platform with more than 7 million users."
               description="I took it from a small bet to the company's core subscriber product, with ~20% of portfolios now linked, and own it end to end. The engineering: Plaid/SnapTrade linking, AI statement import, Redux→React Query and Cypress→Jest migrations."
-              imageAlt="Simply Wall St demo portfolio showing holdings, returns and dividends"
+              video="/portfolio-demo.mp4"
+              image="/portfolio-demo.jpg"
+              imageAlt="Screen recording of the Simply Wall St demo portfolio: holdings, analysis, dividends and returns"
               liveLink="https://simplywall.st/portfolio/demo"
               liveLabel="Live demo"
             />

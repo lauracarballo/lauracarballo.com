@@ -1,7 +1,56 @@
+import { useEffect, useRef } from "react";
 import StyledLink from "./StyledLink";
+
+// Plays a muted looping clip only while it is on screen. Nothing downloads
+// until the card scrolls into view; reduced-motion users get the poster and
+// play controls instead of autoplay.
+function ProjectVideo({ src, poster, label }) {
+  const ref = useRef(null);
+
+  useEffect(() => {
+    const video = ref.current;
+    if (!video) return;
+    video.muted = true;
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+    if (reduceMotion) {
+      video.controls = true;
+      return;
+    }
+    if (!("IntersectionObserver" in window)) {
+      video.play().catch(() => {});
+      return;
+    }
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) video.play().catch(() => {});
+        else video.pause();
+      },
+      { threshold: 0.25 }
+    );
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <video
+      ref={ref}
+      className="project__image"
+      src={src}
+      poster={poster}
+      aria-label={label}
+      muted
+      loop
+      playsInline
+      preload="none"
+    />
+  );
+}
 
 export default function Project({
   image,
+  video,
   title,
   subtitle,
   description,
@@ -13,7 +62,11 @@ export default function Project({
 }) {
   return (
     <div className={featured ? "project project--featured" : "project"}>
-      {image && <img className="project__image" src={image} alt={imageAlt} />}
+      {video ? (
+        <ProjectVideo src={video} poster={image} label={imageAlt} />
+      ) : (
+        image && <img className="project__image" src={image} alt={imageAlt} />
+      )}
       <div className="project__container">
         <h3>{title}</h3>
         <h4>{subtitle}</h4>
@@ -33,6 +86,13 @@ export default function Project({
 
         .project--featured {
           max-width: 100%;
+        }
+
+        .project :global(video.project__image) {
+          display: block;
+          width: 100%;
+          height: auto;
+          margin-bottom: 20px;
         }
 
         .project--featured .project__container {
