@@ -93,7 +93,7 @@ export default function Home({ postList }) {
               featured
               title="Portfolio at Simply Wall St"
               subtitle="The feature investors use to track their holdings, returns and dividends on a platform with more than 7 million users."
-              description="I took it from a small bet to the company's core subscriber product, with ~20% of portfolios now linked, and own it end to end. The engineering: Plaid/SnapTrade linking, AI statement import, Redux→React Query and Cypress→Jest migrations."
+              description="I took it from a small bet to the company's core subscriber product, and I own it end to end: roadmap, A/B tests, releases and monitoring."
               video="/portfolio-demo.mp4"
               image="/portfolio-demo.jpg"
               imageAlt="Screen recording of the Simply Wall St demo portfolio: holdings, analysis, dividends and returns"
