@@ -39,7 +39,7 @@ export default function Home({ postList }) {
                 Product Engineer
               </span>
               <span className="hero__text__about__subline">
-                I build fintech products end to end, from roadmap to release.
+                I build products end to end, from roadmap to release.
                 For five years I've owned Portfolio at Simply Wall St, taking it
                 from a small bet to the company's core subscriber feature.
               </span>
@@ -193,7 +193,12 @@ export default function Home({ postList }) {
 
       <style jsx>{`
         header {
-          height: 760px;
+          min-height: 760px;
+          box-sizing: border-box;
+          /* Room under the hero text for the absolutely positioned
+             "Recent Work" heading, so longer copy grows the header
+             instead of running into the heading and photo. */
+          padding-bottom: calc(min(8rem, 6.5vw) + 60px);
           position: relative;
           width: 100%;
           max-width: 1320px;
@@ -228,6 +233,7 @@ export default function Home({ postList }) {
         }
 
         .hero__links {
+          max-width: 35vw;
           display: flex;
           flex-wrap: wrap;
           gap: 30px;
@@ -360,6 +366,12 @@ export default function Home({ postList }) {
         @media only screen and (max-width: 768px) {
           header {
             height: 1040px;
+            min-height: 0;
+            padding-bottom: 0;
+          }
+
+          .hero__links {
+            max-width: none;
           }
           .hero {
             max-width: 100%;
