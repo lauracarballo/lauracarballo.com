@@ -7,7 +7,9 @@ Laura's personal site (Next.js 12.3, React 17, deployed on Vercel). The site is 
 - **Agent plan:** https://claude.ai/artifact/CbRsg1ozfR5QUgN5xCN85L. A Claude Doc with the phases, inputs and guardrails summarised below.
 - **Site review:** https://claude.ai/artifact/4w46E5cs8So6ySESGuhAyJ. The source of truth for all copy, also a Claude Doc. Laura still edits it.
 
-Read both with the Claude Docs connector (`read` the doc, then its tab). Don't web-fetch them. Re-read the site review at the start of every phase, and write it to `docs/site-review.md` in that phase's PR, so the repo has the copy each phase used.
+Read both with the Claude Docs connector (`read` the doc, then its tab). Don't web-fetch them. Re-read the site review at the start of every phase and save it to `docs/site-review.md` as a local working copy.
+
+**This repo is public. Never commit `docs/site-review.md` or any other part of the site review.** Besides the copy, it holds private notes (job search, employer, CV comparisons). `.gitignore` excludes the file; keep it that way. Copy only the site text that ships into the components, and never quote the review's other notes in commits or PR descriptions.
 
 ## Starting a phase
 

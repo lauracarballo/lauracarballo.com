@@ -35,3 +35,6 @@ yarn-error.log*
 
 # claude code local config
 /.claude/
+
+# private site review: local working copy only, never commit
+/docs/site-review.md
