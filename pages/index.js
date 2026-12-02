@@ -478,6 +478,11 @@ export async function getStaticProps() {
 }
 
 async function getDevToPosts() {
+  if (!process.env.API_KEY) {
+    console.warn("API_KEY is not set: skipping dev.to posts.");
+    return [];
+  }
+
   const { data } = await axios.get("https://dev.to/api/articles/me", {
     headers: {
       "Api-Key": process.env.API_KEY,
