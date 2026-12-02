@@ -64,7 +64,7 @@ export default function Home({ postList }) {
         </div>
 
         <div className="projects__animation">
-          <h2 className="projects__title">Projects</h2>
+          <h2 className="projects__title">Recent Work</h2>
           <div className="projects__svg">
             {/* <svg
               width="102"
@@ -265,6 +265,11 @@ export default function Home({ postList }) {
           left: 60px;
           bottom: -15px;
         }
+        .projects__title {
+          font-size: min(8rem, 6.5vw);
+          white-space: nowrap;
+        }
+
         .projects__svg {
           position: absolute;
           bottom: 35px;
@@ -390,6 +395,7 @@ export default function Home({ postList }) {
           .projects__title {
             position: static;
             text-align: center;
+            font-size: min(6rem, 15vw);
           }
 
           .row {

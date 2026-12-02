@@ -86,6 +86,27 @@ export default function Project({
 
         .project--featured {
           max-width: 100%;
+          display: grid;
+          grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+          grid-template-rows: auto 1fr;
+          column-gap: 40px;
+          align-items: start;
+        }
+
+        .project--featured :global(.project__image) {
+          grid-column: 1;
+          grid-row: 1 / span 2;
+          min-height: 0;
+          margin-bottom: 0;
+        }
+
+        .project--featured .project__container,
+        .project--featured .projects__link {
+          grid-column: 2;
+        }
+
+        .project--featured .projects__link {
+          margin-top: 20px;
         }
 
         .project :global(video.project__image) {
@@ -122,6 +143,14 @@ export default function Project({
 
           .project__image {
             min-height: 0;
+          }
+
+          .project--featured {
+            display: block;
+          }
+
+          .project--featured :global(.project__image) {
+            margin-bottom: 20px;
           }
 
           .project__container {
