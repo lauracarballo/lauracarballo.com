@@ -61,7 +61,7 @@ export function MenuBar({ open, setOpen }) {
         className="mobile-link"
         href="/#projects"
       >
-        Projects
+        Work
       </a>
       <a
         onClick={() => setOpen(!open)}
