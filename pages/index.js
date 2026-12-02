@@ -36,10 +36,25 @@ export default function Home({ postList }) {
             </h1>
             <p className="hero__text__about">
               <span className="hero__text__about__title">
-                Frontend Developer
+                Product Engineer
+              </span>
+              <span className="hero__text__about__subline">
+                I build fintech products end to end, from roadmap to release.
+                For five years I've owned Portfolio at Simply Wall St, taking it
+                from a small bet to the company's core subscriber feature.
               </span>
             </p>
-            <MainLink href="/about">Get to know me</MainLink>
+            <div className="hero__links">
+              <MainLink href="/about">Get to know me</MainLink>
+              {/* TODO(laura): add public/laura-carballo-cv.pdf (phase 5 wires this up). */}
+              <MainLink
+                href="/laura-carballo-cv.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Download CV
+              </MainLink>
+            </div>
           </div>
           <img
             className="hero__img animation-right"
@@ -218,7 +233,7 @@ export default function Home({ postList }) {
 
       <style jsx>{`
         header {
-          height: 650px;
+          height: 760px;
           position: relative;
           width: 100%;
           max-width: 1320px;
@@ -242,8 +257,20 @@ export default function Home({ postList }) {
         }
 
         .hero__text__about__title {
+          display: block;
           font-size: 35px;
           color: #810000;
+        }
+
+        .hero__text__about__subline {
+          display: block;
+          margin-top: 10px;
+        }
+
+        .hero__links {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 30px;
         }
 
         .hero__text__title_small {
@@ -367,7 +394,7 @@ export default function Home({ postList }) {
 
         @media only screen and (max-width: 768px) {
           header {
-            height: 820px;
+            height: 1040px;
           }
           .hero {
             max-width: 100%;

@@ -16,7 +16,7 @@ export default function About() {
               <span className="hero__text__title_bold">Laura</span>
               <span className="hero__text__title_bold">Carballo</span>
             </div>
-            <span className="hero__text__subtitle">Frontend Developer</span>
+            <span className="hero__text__subtitle">Product Engineer</span>
           </div>
           <div className="mobile-menu">
             <Burger open={open} setOpen={setOpen} />
@@ -26,28 +26,38 @@ export default function About() {
         <div className="content">
           <div className="content-p">
             <p>
-              Hi, I'm <strong>Laura</strong>, a frontend developer at{" "}
-              <a href="https://simplywall.st/" target="_blank">
-                <strong>Simply Wall St</strong>
-              </a>
-              .
+              Hi, I'm <strong>Laura</strong>, a product engineer based in the
+              Algarve, Portugal.
             </p>
             <p>
-              My interest in web development began over two years ago when
-              joining a bootcamp and learning{" "}
-              <strong>HTML, CSS, and JavaScript</strong>. I fell in love with
-              the endless creativity and autonomy that comes with writing
-              software.
+              Since 2021 I've built and owned Portfolio at Simply Wall St, the
+              feature investors use to track their holdings, returns and dividends on a platform
+              with more than 7 million users. I took it from a small bet to the
+              company's core subscriber product and own it end to end: the
+              roadmap, A/B tests, frontend across web, iOS and Android, releases
+              and monitoring.
             </p>
             <p>
-              Most of my projects are crafted in{" "}
-              <strong>React and the Next.js</strong> framework. I also have some
-              experience working with <strong>Node.js</strong>, and have recently
-              developed an interest in serverless technologies, namely{" "}
-              <strong>AWS Lambda and DynamoDB</strong>. I also have a keen
-              interest in developing <strong>Design Systems</strong>, which is a
-              great way to focus on user experience, accessibility, and
-              inclusivity.
+              Lately I've been bringing AI into how our team builds. I set up a
+              multi-agent Claude Code workflow that migrated our entire Cypress
+              suite to unit tests, making CI much faster, and helped the team
+              adopt AI tooling for planning and code review. On the side I'm
+              building a family AI assistant in TypeScript and Node, with a
+              provider-agnostic LLM layer and pluggable services.
+            </p>
+            <p>
+              I came to software from business. I studied Business
+              Administration and Law and worked in account management at
+              trivago. In 2020 I switched to code, first through an online
+              bootcamp then teaching myself the rest while freelancing. Because
+              of that path, I care about why a feature matters to the business
+              as much as how it's built. I'm especially interested in design
+              systems and accessibility and I've written about both for the
+              LogRocket Blog and DEV Community.
+            </p>
+            <p>
+              I speak Spanish, English and German. I'm open to fully remote
+              roles with international teams.
             </p>
           </div>
 
