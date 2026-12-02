@@ -16,7 +16,7 @@ export default function About() {
               <span className="hero__text__title_bold">Laura</span>
               <span className="hero__text__title_bold">Carballo</span>
             </div>
-            <span className="hero__text__subtitle">Front end Developer</span>
+            <span className="hero__text__subtitle">Frontend Developer</span>
           </div>
           <div className="mobile-menu">
             <Burger open={open} setOpen={setOpen} />
@@ -26,14 +26,14 @@ export default function About() {
         <div className="content">
           <div className="content-p">
             <p>
-              Hi, i'm <strong>Laura</strong>, a front end developer at{" "}
+              Hi, I'm <strong>Laura</strong>, a frontend developer at{" "}
               <a href="https://simplywall.st/" target="_blank">
                 <strong>Simply Wall St</strong>
               </a>
               .
             </p>
             <p>
-              My interest for web development began over two years ago when
+              My interest in web development began over two years ago when
               joining a bootcamp and learning{" "}
               <strong>HTML, CSS, and JavaScript</strong>. I fell in love with
               the endless creativity and autonomy that comes with writing
@@ -41,9 +41,9 @@ export default function About() {
             </p>
             <p>
               Most of my projects are crafted in{" "}
-              <strong>React and the NextJS</strong> framework. I also have some
-              experience working with <strong>NodeJS</strong>, and have recently
-              developed an interest for serverless technologies, namely{" "}
+              <strong>React and the Next.js</strong> framework. I also have some
+              experience working with <strong>Node.js</strong>, and have recently
+              developed an interest in serverless technologies, namely{" "}
               <strong>AWS Lambda and DynamoDB</strong>. I also have a keen
               interest in developing <strong>Design Systems</strong>, which is a
               great way to focus on user experience, accessibility, and

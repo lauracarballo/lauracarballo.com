@@ -10,7 +10,7 @@ export default function SecondaryNav() {
           <span className="hero__text__title_bold">Laura</span>
           <span className="hero__text__title_bold">Carballo</span>
         </div>
-        <span className="hero__text__subtitle">Front end Developer</span>
+        <span className="hero__text__subtitle">Frontend Developer</span>
       </div>
       <div className="mobile-menu">
         <Burger open={open} setOpen={setOpen} />
