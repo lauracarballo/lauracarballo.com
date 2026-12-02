@@ -30,8 +30,8 @@ export default function About() {
               Algarve, Portugal.
             </p>
             <p>
-              Since 2021 I've built and owned Portfolio, the feature investors
-              use to track their holdings, returns and dividends on a platform
+              Since 2021 I've built and owned Portfolio at Simply Wall St, the
+              feature investors use to track their holdings, returns and dividends on a platform
               with more than 7 million users. I took it from a small bet to the
               company's core subscriber product and own it end to end: the
               roadmap, A/B tests, frontend across web, iOS and Android, releases
