@@ -284,8 +284,11 @@ export default function Home({ postList }) {
         .hero__img {
           position: absolute;
           right: -10px;
-          bottom: 0px;
-          width: 50%;
+          /* Top edge lines up with the "Hello, I'm" line. */
+          top: 2.75rem;
+          /* Half the header, but never wider than the space right of
+             "Carballo" (which ends ~490px in at every desktop width). */
+          width: min(50%, calc(100% - 530px));
           height: auto;
         }
 
