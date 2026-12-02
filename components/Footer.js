@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
     <footer>
-      <div className="copyright">© {new Date().getFullYear()}, Laura Carballo. Build with NextJS</div>
+      <div className="copyright">© {new Date().getFullYear()}, Laura Carballo. Built with Next.js</div>
       <style jsx>{`
         footer {
           display: flex;

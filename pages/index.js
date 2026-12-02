@@ -36,7 +36,7 @@ export default function Home({ postList }) {
             </h1>
             <p className="hero__text__about">
               <span className="hero__text__about__title">
-                Front-end Developer
+                Frontend Developer
               </span>
             </p>
             <MainLink href="/about">Get to know me</MainLink>
@@ -77,7 +77,7 @@ export default function Home({ postList }) {
             <Project
               image="/bookshelf-readme.png"
               title="My Bookshelf"
-              subtitle="Full Stack App created with React, DynamoDB and AWS lambda to build your own personal bookshelf"
+              subtitle="Full-stack app created with React, DynamoDB and AWS Lambda to build your own personal bookshelf"
               description="I started this app to keep track of the books I had read and wished to read throughout the year and I later added a login and sign up page to allow others to build their own bookshelf too."
               codeLink="https://github.com/lauracarballo/books-api"
               liveLink="http://books.lauracarballo.com/"
@@ -85,7 +85,7 @@ export default function Home({ postList }) {
             <Project
               image="/zapien-screenshot.png"
               title="Zapien"
-              subtitle="Full Stak App built with the NextJS framework and serverless backend using NodeJS in AWS Lambda."
+              subtitle="Full-stack app built with the Next.js framework and serverless backend using Node.js in AWS Lambda."
               description="A network that connects ethical and sustainable brands with conscious influencers and creators."
               liveLink="https://zapien.co/"
               codeLink=""
@@ -158,7 +158,7 @@ export default function Home({ postList }) {
                   svg: <ReactIcon />,
                 },
                 {
-                  name: "NodeJS",
+                  name: "Node.js",
                   svg: <NodeJSIcon />,
                 },
                 {
@@ -194,15 +194,9 @@ export default function Home({ postList }) {
             <div className="social-media">
               <a
                 href="https://github.com/lauracarballo"
-                aria-label="Go to Laura's Github Profile"
+                aria-label="Go to Laura's GitHub Profile"
               >
                 <i className="icon fab fa-github"></i>
-              </a>
-              <a
-                href="https://twitter.com/lcarb14"
-                aria-label="Go to Laura's Twitter Profile"
-              >
-                <i className="icon fab fa-twitter"></i>
               </a>
               <a
                 href="mailto:laura.carballo14@gmail.com"
@@ -211,8 +205,8 @@ export default function Home({ postList }) {
                 <i className="icon fa fa-envelope" aria-hidden="true"></i>
               </a>
               <a
-                href="https://www.linkedin.com/in/laura-carballo-arjona-8b6808114/"
-                aria-label="Go to Laura's Linkedin Profile"
+                href="https://www.linkedin.com/in/laura-carballo/"
+                aria-label="Go to Laura's LinkedIn Profile"
               >
                 <i className="icon fab fa-linkedin-in" aria-hidden="true"></i>
               </a>
