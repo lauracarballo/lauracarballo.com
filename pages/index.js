@@ -89,58 +89,17 @@ export default function Home({ postList }) {
       <main>
         <section id="projects">
           <div className="row">
+            {/* TODO(laura): add public/portfolio-demo.* (screenshot of the demo portfolio) and pass it as image="/portfolio-demo.png" */}
             <Project
-              image="/bookshelf-readme.png"
-              title="My Bookshelf"
-              subtitle="Full-stack app created with React, DynamoDB and AWS Lambda to build your own personal bookshelf"
-              description="I started this app to keep track of the books I had read and wished to read throughout the year and I later added a login and sign up page to allow others to build their own bookshelf too."
-              codeLink="https://github.com/lauracarballo/books-api"
-              liveLink="http://books.lauracarballo.com/"
+              featured
+              title="Portfolio at Simply Wall St"
+              subtitle="The feature investors use to track their holdings, returns and dividends on a platform with more than 7 million users."
+              description="I took it from a small bet to the company's core subscriber product, with ~20% of portfolios now linked, and own it end to end. The engineering: Plaid/SnapTrade linking, AI statement import, Redux→React Query and Cypress→Jest migrations."
+              imageAlt="Simply Wall St demo portfolio showing holdings, returns and dividends"
+              liveLink="https://simplywall.st/portfolio/demo"
+              liveLabel="Live demo"
             />
-            <Project
-              image="/zapien-screenshot.png"
-              title="Zapien"
-              subtitle="Full-stack app built with the Next.js framework and serverless backend using Node.js in AWS Lambda."
-              description="A network that connects ethical and sustainable brands with conscious influencers and creators."
-              liveLink="https://zapien.co/"
-              codeLink=""
-            />
-          </div>
-          <div className="row">
-            <Project
-              image="/motoalcala-screenshot.png"
-              title="MotoAlcala"
-              subtitle="Website built using HTML, combining the Bootstrap framework and custom CSS for styling. Back office for administration purposes using PHP and simple text-based database."
-              description="I designed and created a website for a motorbike shop."
-              liveLink="https://motoalcala.es/"
-              codeLink="https://github.com/lauracarballo/moto-alcala"
-            />
-            <Project
-              image="/interactive-pricing-screenshot.png"
-              title="FEM - Interactive Pricing Page"
-              subtitle="Component built using React and Styled Components"
-              description="I built this interactive pricing component following the Frontend Mentor design and styling guidances. The main challenge was to use the slider and toggle to see prices for different page view numbers."
-              liveLink="https://interactive-pricing-component-fem.netlify.app/"
-              codeLink="https://github.com/lauracarballo/crowdfunding-product-page-fem"
-            />
-          </div>
-          <div className="row">
-            <Project
-              image="/crowdfunding-product-page-screenshot.png"
-              title="FEM - Crowdfunding Product Page"
-              subtitle="App built using React and Styled Components. Backend built using Express.js"
-              description="I built a crowdfunding product page following the Frontend Mentor design and styling guidances. The user will be able to see an update in the progress bar and total money raised based on their pledge total after confirming a pledge."
-              liveLink="https://crowdfunding-product-page-fem.netlify.app/"
-              codeLink="https://github.com/lauracarballo/crowdfunding-product-page-fem"
-            />
-            <Project
-              image="/chat-app-screenshot.png"
-              title="FEM - Chat App"
-              subtitle="App built using React and Styled Components."
-              description="I tested my CSS skills building a mobile component for a chat app following the Frontend Mentor design and styling guidances."
-              liveLink="https://chat-app-fem.netlify.app/"
-              codeLink="https://github.com/lauracarballo/chat-app-fem"
-            />
+            {/* TODO(laura): add the family assistant card (no Code link) once public/family-assistant.* exists */}
           </div>
         </section>
         <section id="blog">
