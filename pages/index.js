@@ -108,16 +108,9 @@ export default function Home({ postList }) {
                 { name: "Node.js" },
                 { name: "GraphQL" },
                 { name: "Next.js" },
-                { name: "AWS Lambda" },
-                { name: "DynamoDB" },
                 { name: "React Query" },
-                { name: "Tailwind CSS" },
                 { name: "A/B testing" },
-                { name: "Feature flags" },
                 { name: "Jest / RTL" },
-                { name: "GitLab CI/CD" },
-                { name: "Sentry" },
-                { name: "Datadog" },
                 { name: "Claude Code" },
               ]}
             />
