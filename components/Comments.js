@@ -96,6 +96,7 @@ export default function Comments({ slug }) {
                 <img
                   className="comment__author-img"
                   src={c.avatar}
+                  alt={`${c.name}'s GitHub avatar`}
                   title={c.name}
                 />
                 <div className="comment__author-info">

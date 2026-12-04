@@ -8,7 +8,7 @@ export default function About() {
   const [open, setOpen] = useState(false);
   return (
     <>
-      <Head title="Laura Carballo" />
+      <Head />
       <div className="wrapper">
         <nav>
           <div className="logo">
