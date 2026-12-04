@@ -56,7 +56,6 @@ export default function Home({ postList }) {
             </p>
             <div className="hero__links">
               <MainLink href="/about">Get to know me</MainLink>
-              {/* TODO(laura): add public/laura-carballo-cv.pdf. This link 404s until it exists. */}
               <MainLink
                 href="/laura-carballo-cv.pdf"
                 target="_blank"
