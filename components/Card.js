@@ -4,7 +4,7 @@ export default function Card({ title, date, likes, comments, views }) {
       <div className="card">
         <h3 className="card__title">{title}</h3>
         <div className="card__row">
-          {/* <span className="card__date">{date}</span> */}
+          <span className="card__date">{date}</span>
           <div className="card__interactions">
             <svg
               className="svg"
@@ -80,6 +80,7 @@ export default function Card({ title, date, likes, comments, views }) {
         }
         .card__date {
           font-size: 18px;
+          margin-right: 20px;
         }
         @media only screen and (max-width: 768px) {
           .card {

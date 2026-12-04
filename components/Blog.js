@@ -1,6 +1,14 @@
 import Link from "next/link";
-import ms from "ms";
 import Card, { MarkdownCard } from "./Card";
+
+// Month and year, e.g. "Oct 2020". UTC so the server and browser agree.
+function formatDate(date) {
+  return new Date(date).toLocaleDateString("en-US", {
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}
 
 export default function Posts({ postList }) {
   return (
@@ -16,11 +24,7 @@ export default function Posts({ postList }) {
                     <a target="_blank">
                       <Card
                         title={post.title}
-                        date={
-                          ms(Date.now() - new Date(post.createdAt), {
-                            long: true,
-                          }) + " ago"
-                        }
+                        date={formatDate(post.createdAt)}
                         comments={post.commentsCount}
                         likes={post.reactionsCount}
                         views={post.viewsCount}
@@ -30,10 +34,7 @@ export default function Posts({ postList }) {
                     <a target="_blank">
                       <MarkdownCard
                         title={post.title}
-                        date={
-                          ms(Date.now() - post.createdAt, { long: true }) +
-                          " ago"
-                        }
+                        date={formatDate(post.createdAt)}
                       />
                     </a>
                   )}
@@ -45,11 +46,7 @@ export default function Posts({ postList }) {
             <a target="_blank">
               <MarkdownCard
                 title="Testing accessibility with Storybook"
-                date={
-                  ms(Date.now() - new Date(`2021 September 28`).getTime(), {
-                    long: true,
-                  }) + " ago"
-                }
+                date={`LogRocket Blog · ${formatDate("2021-09-28")}`}
               />
             </a>
           </Link>
