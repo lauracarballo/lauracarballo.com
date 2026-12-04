@@ -20,7 +20,11 @@ export default function Header({ active }) {
       <div className={active ? "user__login" : "displayNone"}>
         {session ? (
           <>
-            <img src={session.user.github.avatar} className="user__img" />
+            <img
+              src={session.user.github.avatar}
+              className="user__img"
+              alt="Your GitHub avatar"
+            />
             <a
               href="#"
               onClick={handleLogout}

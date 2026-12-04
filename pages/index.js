@@ -5,15 +5,34 @@ import path from "path";
 import Footer from "../components/Footer";
 import Form, { Input, TextArea } from "../components/Form";
 import Head from "../components/Head";
+import NextHead from "next/head";
 import Nav from "../components/Header";
 import Icons from "../components/Icons";
 import MainLink from "../components/MainLink";
 import Project from "../components/Project";
 
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Laura Carballo",
+  jobTitle: "Product Engineer",
+  url: "https://lauracarballo.com/",
+  sameAs: [
+    "https://github.com/lauracarballo",
+    "https://www.linkedin.com/in/laura-carballo/",
+  ],
+};
+
 export default function Home({ postList }) {
   return (
     <>
-      <Head title="Laura Carballo" />
+      <Head />
+      <NextHead>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
+      </NextHead>
 
       <Nav />
 
@@ -37,7 +56,7 @@ export default function Home({ postList }) {
             </p>
             <div className="hero__links">
               <MainLink href="/about">Get to know me</MainLink>
-              {/* TODO(laura): add public/laura-carballo-cv.pdf (phase 5 wires this up). */}
+              {/* TODO(laura): add public/laura-carballo-cv.pdf. This link 404s until it exists. */}
               <MainLink
                 href="/laura-carballo-cv.pdf"
                 target="_blank"
@@ -50,7 +69,7 @@ export default function Home({ postList }) {
           <img
             className="hero__img animation-right"
             src="/laura.jpeg"
-            alt="Laura wearing a nice red hat"
+            alt="Laura Carballo"
           />
         </div>
 

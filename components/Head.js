@@ -1,21 +1,22 @@
 import NextHead from "next/head";
 import { string } from "prop-types";
 
-const defaultDescription = "";
-const defaultKeywords = "";
-const defaultOGURL = "";
-const defaultOGImage = "";
+const siteUrl = "https://lauracarballo.com/";
+const defaultTitle = "Laura Carballo — Product Engineer";
+const defaultDescription =
+  "Product engineer. 5+ years owning Portfolio at Simply Wall St end to end. React, TypeScript, Node, fintech. Based in Portugal, working remotely.";
+const defaultOGURL = siteUrl;
+const defaultOGImage = `${siteUrl}og-image.png`;
 
 const Head = (props) => (
   <NextHead>
     <meta charSet="UTF-8" />
-    <title>{props.title || ""}</title>
+    <title>{props.title || defaultTitle}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
       content={props.description || defaultDescription}
     />
-    <meta name="keywords" content={props.keywords || defaultKeywords} />
     <link
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
       rel="stylesheet"
@@ -33,24 +34,23 @@ const Head = (props) => (
     <link rel="mask-icon" href="/favicon-mask.svg" color="#000000" />
 
     <meta property="og:url" content={props.url || defaultOGURL} />
-    <meta property="og:title" content={props.title || ""} />
+    <meta property="og:title" content={props.title || defaultTitle} />
     <meta
       property="og:description"
       content={props.description || defaultDescription}
     />
-    <meta name="twitter:site" content={props.url || defaultOGURL} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={props.ogImage || defaultOGImage} />
     <meta property="og:image" content={props.ogImage || defaultOGImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={defaultTitle} />
   </NextHead>
 );
 
 Head.propTypes = {
   title: string,
   description: string,
-  keywords: string,
   url: string,
   ogImage: string,
 };
