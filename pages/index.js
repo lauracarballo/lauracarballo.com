@@ -6,16 +6,7 @@ import Footer from "../components/Footer";
 import Form, { Input, TextArea } from "../components/Form";
 import Head from "../components/Head";
 import Nav from "../components/Header";
-import Icons, {
-  ReactIcon,
-  JSIcon,
-  NodeJSIcon,
-  GitIcon,
-  HTMLIcon,
-  CSSIcon,
-  AWSLambdaIcon,
-  AccessibilityIcon,
-} from "../components/Icons";
+import Icons from "../components/Icons";
 import MainLink from "../components/MainLink";
 import Project from "../components/Project";
 
@@ -104,7 +95,7 @@ export default function Home({ postList }) {
           </div>
         </section>
         <section id="blog">
-          <h2 className="h2__mobile">My Blog</h2>
+          <h2 className="h2__mobile">Writing</h2>
           <Posts postList={postList} />
         </section>
         <section id="skills">
@@ -112,38 +103,22 @@ export default function Home({ postList }) {
           <div className="skills-icons">
             <Icons
               icons={[
-                {
-                  name: "JavaScript",
-                  svg: <JSIcon />,
-                },
-                {
-                  name: "HTML",
-                  svg: <HTMLIcon />,
-                },
-                {
-                  name: "CSS",
-                  svg: <CSSIcon />,
-                },
-                {
-                  name: "Git",
-                  svg: <GitIcon />,
-                },
-                {
-                  name: "React",
-                  svg: <ReactIcon />,
-                },
-                {
-                  name: "Node.js",
-                  svg: <NodeJSIcon />,
-                },
-                {
-                  name: "Accessibility",
-                  svg: <AccessibilityIcon />,
-                },
-                {
-                  name: "AWS Lambda",
-                  svg: <AWSLambdaIcon />,
-                },
+                { name: "React" },
+                { name: "TypeScript" },
+                { name: "Node.js" },
+                { name: "GraphQL" },
+                { name: "Next.js" },
+                { name: "AWS Lambda" },
+                { name: "DynamoDB" },
+                { name: "React Query" },
+                { name: "Tailwind CSS" },
+                { name: "A/B testing" },
+                { name: "Feature flags" },
+                { name: "Jest / RTL" },
+                { name: "GitLab CI/CD" },
+                { name: "Sentry" },
+                { name: "Datadog" },
+                { name: "Claude Code" },
               ]}
             />
           </div>
@@ -187,6 +162,9 @@ export default function Home({ postList }) {
               </a>
             </div>
           </div>
+          <p className="contact__location">
+            Based in the Algarve, Portugal (WET). Open to fully remote roles.
+          </p>
         </section>
       </main>
       <Footer />
@@ -317,6 +295,10 @@ export default function Home({ postList }) {
           display: flex;
           flex-direction: row;
           justify-content: space-between;
+        }
+
+        .contact__location {
+          margin: 30px 0 0;
         }
 
          {

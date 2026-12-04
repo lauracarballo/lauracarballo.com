@@ -67,7 +67,7 @@ export default function Nav() {
               href: "/#projects",
             },
             {
-              name: "Blog",
+              name: "Writing",
               href: "/#blog",
             },
             {
